@@ -1,0 +1,2139 @@
+<p>
+    &lt;!DOCTYPE html&gt;
+</p>
+<p>
+    &lt;html lang="en" class="scroll-smooth"&gt;
+</p>
+<p>
+    &lt;head&gt;
+</p>
+<p>
+        &lt;meta charset="UTF-8"&gt;
+</p>
+<p>
+        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+</p>
+<p>
+        &lt;title&gt;SMT RECORDS OPC PVT LTD | Music Distribution &amp; Management&lt;/title&gt;
+</p>
+<p>
+        &lt;meta name="description" content="Global music distribution, YouTube management, and digital rights services for independent artists."&gt;
+</p>
+<p>
+</p>
+<p>
+        &lt;!-- Tailwind CSS --&gt;
+</p>
+<p>
+        &lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+</p>
+<p>
+</p>
+<p>
+        &lt;!-- Google Fonts --&gt;
+</p>
+<p>
+        &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;
+</p>
+<p>
+        &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;
+</p>
+<p>
+        &lt;link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&amp;family=Space+Grotesk:wght@300;500;700&amp;display=swap" rel="stylesheet"&gt;
+</p>
+<p>
+</p>
+<p>
+        &lt;!-- Font Awesome --&gt;
+</p>
+<p>
+        &lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"&gt;
+</p>
+<p>
+        &lt;!-- Custom Config &amp; Styles --&gt;
+</p>
+<p>
+        &lt;script&gt;
+</p>
+<p>
+            tailwind.config = {
+</p>
+<p>
+                theme: {
+</p>
+<p>
+                    extend: {
+</p>
+<p>
+                        fontFamily: {
+</p>
+<p>
+                            sans: ['Outfit', 'sans-serif'],
+</p>
+<p>
+                            display: ['Space Grotesk', 'sans-serif'],
+</p>
+<p>
+                        },
+</p>
+<p>
+                        colors: {
+</p>
+<p>
+                            brand: {
+</p>
+<p>
+                                dark: '#0f0f13',
+</p>
+<p>
+                                purple: '#8b5cf6',
+</p>
+<p>
+                                blue: '#3b82f6',
+</p>
+<p>
+                                red: '#ef4444', 
+</p>
+<p>
+                                gold: '#eab308',
+</p>
+<p>
+                            }
+</p>
+<p>
+                        },
+</p>
+<p>
+                        backgroundImage: {
+</p>
+<p>
+                            'hero-pattern': "linear-gradient(to right bottom, rgba(15, 15, 19, 0.9), rgba(15, 15, 19, 0.8)), url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&amp;w=2070&amp;auto=format&amp;fit=crop')",
+</p>
+<p>
+                            'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+</p>
+<p>
+                        }
+</p>
+<p>
+                    }
+</p>
+<p>
+                }
+</p>
+<p>
+            }
+</p>
+<p>
+        &lt;/script&gt;
+</p>
+<p>
+        &lt;style&gt;
+</p>
+<p>
+            /* Custom Utilities */
+</p>
+<p>
+            .glass-card {
+</p>
+<p>
+                background: rgba(255, 255, 255, 0.03);
+</p>
+<p>
+                backdrop-filter: blur(10px);
+</p>
+<p>
+                border: 1px solid rgba(255, 255, 255, 0.05);
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .text-gradient {
+</p>
+<p>
+                background: linear-gradient(to right, #8b5cf6, #3b82f6, #ef4444);
+</p>
+<p>
+                -webkit-background-clip: text;
+</p>
+<p>
+                -webkit-text-fill-color: transparent;
+</p>
+<p>
+            }
+</p>
+<p>
+            .text-gradient-gold {
+</p>
+<p>
+                background: linear-gradient(to right, #fbbf24, #d97706);
+</p>
+<p>
+                -webkit-background-clip: text;
+</p>
+<p>
+                -webkit-text-fill-color: transparent;
+</p>
+<p>
+            }
+</p>
+<p>
+            .animate-float {
+</p>
+<p>
+                animation: float 6s ease-in-out infinite;
+</p>
+<p>
+            }
+</p>
+<p>
+            @keyframes float {
+</p>
+<p>
+                0% { transform: translateY(0px); }
+</p>
+<p>
+                50% { transform: translateY(-20px); }
+</p>
+<p>
+                100% { transform: translateY(0px); }
+</p>
+<p>
+            }
+</p>
+<p>
+            /* Scrollbar */
+</p>
+<p>
+            ::-webkit-scrollbar {
+</p>
+<p>
+                width: 10px;
+</p>
+<p>
+            }
+</p>
+<p>
+            ::-webkit-scrollbar-track {
+</p>
+<p>
+                background: #0f0f13; 
+</p>
+<p>
+            }
+</p>
+<p>
+            ::-webkit-scrollbar-thumb {
+</p>
+<p>
+                background: #333; 
+</p>
+<p>
+                border-radius: 5px;
+</p>
+<p>
+            }
+</p>
+<p>
+            ::-webkit-scrollbar-thumb:hover {
+</p>
+<p>
+                background: #555; 
+</p>
+<p>
+            }
+</p>
+<p>
+</p>
+<p>
+            .ai-glow {
+</p>
+<p>
+                box-shadow: 0 0 15px rgba(139, 92, 246, 0.3);
+</p>
+<p>
+            }
+</p>
+<p>
+            .ai-glow:focus-within {
+</p>
+<p>
+                box-shadow: 0 0 25px rgba(139, 92, 246, 0.6);
+</p>
+<p>
+            }
+</p>
+<p>
+        &lt;/style&gt;
+</p>
+<p>
+    &lt;/head&gt;
+</p>
+<p>
+    &lt;body class="bg-brand-dark text-white overflow-x-hidden selection:bg-brand-purple selection:text-white"&gt;
+</p>
+<p>
+        &lt;!-- Navigation --&gt;
+</p>
+<p>
+        &lt;nav class="fixed w-full z-50 transition-all duration-300 bg-brand-dark/90 backdrop-blur-md border-b border-white/5" id="navbar"&gt;
+</p>
+<p>
+            &lt;div class="container mx-auto px-6 py-4 flex justify-between items-center"&gt;
+</p>
+<p>
+                &lt;a href="#" class="text-2xl font-display font-bold tracking-tighter"&gt;
+</p>
+<p>
+                    SMT &lt;span class="text-brand-red"&gt;RECORDS&lt;/span&gt;
+</p>
+<p>
+                &lt;/a&gt;
+</p>
+<p>
+</p>
+<p>
+                &lt;!-- Desktop Menu --&gt;
+</p>
+<p>
+                &lt;div class="hidden md:flex items-center space-x-8"&gt;
+</p>
+<p>
+                    &lt;a href="#home" class="hover:text-brand-blue transition-colors text-sm uppercase tracking-wide"&gt;Home&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#about" class="hover:text-brand-blue transition-colors text-sm uppercase tracking-wide"&gt;About&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#artists" class="hover:text-brand-blue transition-colors text-sm uppercase tracking-wide"&gt;Artists&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#videos" class="hover:text-brand-blue transition-colors text-sm uppercase tracking-wide"&gt;Videos&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#team" class="hover:text-brand-blue transition-colors text-sm uppercase tracking-wide"&gt;Team&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#ai-studio" class="text-brand-gold hover:text-white transition-colors text-sm uppercase tracking-wide font-bold"&gt;&lt;i class="fas fa-sparkles mr-1"&gt;&lt;/i&gt; AI Studio&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#contact" class="px-6 py-2 bg-gradient-to-r from-brand-purple to-brand-blue rounded-full text-white font-bold text-sm hover:shadow-lg hover:shadow-brand-purple/50 transition-all transform hover:-translate-y-0.5"&gt;
+</p>
+<p>
+                        Contact Us
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;!-- Mobile Menu Button --&gt;
+</p>
+<p>
+                &lt;button id="menu-btn" class="md:hidden text-white focus:outline-none"&gt;
+</p>
+<p>
+                    &lt;i class="fas fa-bars text-2xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                &lt;/button&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+            &lt;!-- Mobile Menu Overlay --&gt;
+</p>
+<p>
+            &lt;div id="mobile-menu" class="hidden md:hidden bg-brand-dark border-t border-white/10 absolute w-full"&gt;
+</p>
+<p>
+                &lt;div class="flex flex-col p-6 space-y-4"&gt;
+</p>
+<p>
+                    &lt;a href="#home" class="mobile-link text-lg text-gray-300 hover:text-white"&gt;Home&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#about" class="mobile-link text-lg text-gray-300 hover:text-white"&gt;About&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#artists" class="mobile-link text-lg text-gray-300 hover:text-white"&gt;Artists&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#videos" class="mobile-link text-lg text-gray-300 hover:text-white"&gt;Videos&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#team" class="mobile-link text-lg text-gray-300 hover:text-white"&gt;Team&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#ai-studio" class="mobile-link text-brand-gold font-bold"&gt;&lt;i class="fas fa-sparkles mr-1"&gt;&lt;/i&gt; AI Studio&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#contact" class="mobile-link text-brand-gold font-bold"&gt;Contact Now&lt;/a&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/nav&gt;
+</p>
+<p>
+        &lt;!-- Hero Section --&gt;
+</p>
+<p>
+        &lt;section id="home" class="relative min-h-screen flex items-center justify-center bg-hero-pattern bg-cover bg-center bg-fixed pt-20"&gt;
+</p>
+<p>
+            &lt;!-- Abstract Glows --&gt;
+</p>
+<p>
+            &lt;div class="absolute top-20 left-10 w-72 h-72 bg-brand-purple rounded-full mix-blend-screen filter blur-[100px] opacity-20 animate-pulse"&gt;&lt;/div&gt;
+</p>
+<p>
+            &lt;div class="absolute bottom-20 right-10 w-96 h-96 bg-brand-red rounded-full mix-blend-screen filter blur-[100px] opacity-20"&gt;&lt;/div&gt;
+</p>
+<p>
+            &lt;div class="container mx-auto px-6 relative z-10 text-center"&gt;
+</p>
+<p>
+                &lt;span class="inline-block py-1 px-3 rounded-full bg-white/5 border border-white/10 text-brand-gold text-xs font-bold tracking-widest uppercase mb-6 backdrop-blur-sm"&gt;
+</p>
+<p>
+                    Next Gen Music Distribution
+</p>
+<p>
+                &lt;/span&gt;
+</p>
+<p>
+                &lt;h1 class="text-5xl md:text-7xl lg:text-8xl font-display font-bold leading-tight mb-6"&gt;
+</p>
+<p>
+                    Amplify Your &lt;br&gt;
+</p>
+<p>
+                    &lt;span class="text-gradient"&gt;Voice Globaly&lt;/span&gt;
+</p>
+<p>
+                &lt;/h1&gt;
+</p>
+<p>
+                &lt;p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light"&gt;
+</p>
+<p>
+                    SMT RECORDS OPC PVT LTD empowers independent artists with global distribution, YouTube monetization, and digital rights protection.
+</p>
+<p>
+                &lt;/p&gt;
+</p>
+<p>
+                &lt;div class="flex flex-col sm:flex-row justify-center gap-4"&gt;
+</p>
+<p>
+                    &lt;a href="#contact" class="px-8 py-4 bg-white text-brand-dark font-bold rounded-full hover:bg-gray-200 transition-all flex items-center justify-center gap-2"&gt;
+</p>
+<p>
+                        &lt;i class="fas fa-paper-plane"&gt;&lt;/i&gt; Start Distributing
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#about" class="px-8 py-4 bg-transparent border border-white/20 text-white font-bold rounded-full hover:bg-white/10 transition-all flex items-center justify-center gap-2"&gt;
+</p>
+<p>
+                        Learn More &lt;i class="fas fa-arrow-down"&gt;&lt;/i&gt;
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                &lt;!-- Platforms Strip --&gt;
+</p>
+<p>
+                &lt;div class="mt-16 border-t border-white/10 pt-8"&gt;
+</p>
+<p>
+                    &lt;p class="text-sm text-gray-500 uppercase tracking-widest mb-6"&gt;Distributing to major platforms&lt;/p&gt;
+</p>
+<p>
+                    &lt;div class="flex flex-wrap justify-center gap-8 md:gap-12 opacity-50 grayscale hover:grayscale-0 transition-all duration-500"&gt;
+</p>
+<p>
+                        &lt;div class="flex items-center gap-2"&gt;&lt;i class="fab fa-spotify text-3xl"&gt;&lt;/i&gt; &lt;span class="hidden md:inline font-bold"&gt;Spotify&lt;/span&gt;&lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="flex items-center gap-2"&gt;&lt;i class="fab fa-apple text-3xl"&gt;&lt;/i&gt; &lt;span class="hidden md:inline font-bold"&gt;Apple Music&lt;/span&gt;&lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="flex items-center gap-2"&gt;&lt;i class="fab fa-youtube text-3xl"&gt;&lt;/i&gt; &lt;span class="hidden md:inline font-bold"&gt;YouTube Music&lt;/span&gt;&lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="flex items-center gap-2"&gt;&lt;i class="fab fa-amazon text-3xl"&gt;&lt;/i&gt; &lt;span class="hidden md:inline font-bold"&gt;Amazon&lt;/span&gt;&lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="flex items-center gap-2"&gt;&lt;i class="fas fa-music text-3xl"&gt;&lt;/i&gt; &lt;span class="hidden md:inline font-bold"&gt;JioSaavn&lt;/span&gt;&lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="flex items-center gap-2"&gt;&lt;i class="fas fa-headphones text-3xl"&gt;&lt;/i&gt; &lt;span class="hidden md:inline font-bold"&gt;Wynk&lt;/span&gt;&lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Services Section --&gt;
+</p>
+<p>
+        &lt;section class="py-20 bg-brand-dark relative"&gt;
+</p>
+<p>
+            &lt;div class="container mx-auto px-6"&gt;
+</p>
+<p>
+                &lt;div class="text-center mb-16"&gt;
+</p>
+<p>
+                    &lt;h2 class="text-3xl md:text-5xl font-display font-bold mb-4"&gt;Our &lt;span class="text-brand-blue"&gt;Services&lt;/span&gt;&lt;/h2&gt;
+</p>
+<p>
+                    &lt;div class="w-24 h-1 bg-brand-blue mx-auto rounded-full"&gt;&lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6"&gt;
+</p>
+<p>
+                    &lt;!-- Service 1 --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-8 rounded-2xl hover:bg-white/5 transition-all group"&gt;
+</p>
+<p>
+                        &lt;div class="w-14 h-14 bg-brand-purple/20 rounded-xl flex items-center justify-center mb-6 text-brand-purple group-hover:scale-110 transition-transform"&gt;
+</p>
+<p>
+                            &lt;i class="fas fa-globe-asia text-2xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;h3 class="text-xl font-bold mb-3"&gt;Global Distribution&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400 text-sm"&gt;Release your tracks on 150+ digital stores including Spotify, Apple Music, and Instagram.&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                    &lt;!-- Service 2 --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-8 rounded-2xl hover:bg-white/5 transition-all group"&gt;
+</p>
+<p>
+                        &lt;div class="w-14 h-14 bg-brand-red/20 rounded-xl flex items-center justify-center mb-6 text-brand-red group-hover:scale-110 transition-transform"&gt;
+</p>
+<p>
+                            &lt;i class="fab fa-youtube text-2xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;h3 class="text-xl font-bold mb-3"&gt;YouTube Management&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400 text-sm"&gt;Expert channel growth strategies, CMS management, and Content ID claiming.&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Service 3 --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-8 rounded-2xl hover:bg-white/5 transition-all group"&gt;
+</p>
+<p>
+                        &lt;div class="w-14 h-14 bg-brand-gold/20 rounded-xl flex items-center justify-center mb-6 text-brand-gold group-hover:scale-110 transition-transform"&gt;
+</p>
+<p>
+                            &lt;i class="fas fa-coins text-2xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;h3 class="text-xl font-bold mb-3"&gt;Monetization&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400 text-sm"&gt;Maximize your revenue streams from streaming, publishing, and sync licensing.&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Service 4 --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-8 rounded-2xl hover:bg-white/5 transition-all group"&gt;
+</p>
+<p>
+                        &lt;div class="w-14 h-14 bg-brand-blue/20 rounded-xl flex items-center justify-center mb-6 text-brand-blue group-hover:scale-110 transition-transform"&gt;
+</p>
+<p>
+                            &lt;i class="fas fa-shield-alt text-2xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;h3 class="text-xl font-bold mb-3"&gt;Rights Protection&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400 text-sm"&gt;Comprehensive digital copyright protection to keep your intellectual property safe.&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Founder Section --&gt;
+</p>
+<p>
+        &lt;section id="about" class="py-20 relative overflow-hidden"&gt;
+</p>
+<p>
+            &lt;div class="absolute right-0 top-1/4 w-1/2 h-1/2 bg-gradient-to-b from-brand-blue/10 to-transparent blur-3xl -z-10"&gt;&lt;/div&gt;
+</p>
+<p>
+            &lt;div class="container mx-auto px-6"&gt;
+</p>
+<p>
+                &lt;div class="flex flex-col md:flex-row items-center gap-12"&gt;
+</p>
+<p>
+                    &lt;!-- Image --&gt;
+</p>
+<p>
+                    &lt;div class="w-full md:w-1/2 relative"&gt;
+</p>
+<p>
+                        &lt;div class="relative z-10 rounded-3xl overflow-hidden border-2 border-white/10 shadow-2xl shadow-brand-blue/20 bg-gray-800"&gt;
+</p>
+<p>
+                            &lt;!-- Placeholder for Founder Image --&gt;
+</p>
+<p>
+                            &lt;img src="https://images.unsplash.com/photo-1557862921-37829c790f19?q=80&amp;w=2071&amp;auto=format&amp;fit=crop" alt="Shiv Meena" class="w-full h-[500px] object-cover hover:scale-105 transition-transform duration-700"&gt;
+</p>
+<p>
+                            &lt;div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black to-transparent"&gt;
+</p>
+<p>
+                                &lt;h3 class="text-2xl font-bold"&gt;Shiv Meena&lt;/h3&gt;
+</p>
+<p>
+                                &lt;p class="text-brand-gold"&gt;Founder &amp; CEO&lt;/p&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;!-- Decorative Elements --&gt;
+</p>
+<p>
+                        &lt;div class="absolute -top-4 -left-4 w-24 h-24 border-l-2 border-t-2 border-brand-gold rounded-tl-3xl z-0"&gt;&lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="absolute -bottom-4 -right-4 w-24 h-24 border-r-2 border-b-2 border-brand-gold rounded-br-3xl z-0"&gt;&lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Content --&gt;
+</p>
+<p>
+                    &lt;div class="w-full md:w-1/2"&gt;
+</p>
+<p>
+                        &lt;h2 class="text-4xl md:text-5xl font-display font-bold mb-6"&gt;Visionary Leadership in &lt;span class="text-gradient-gold"&gt;Music&lt;/span&gt;&lt;/h2&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-300 text-lg leading-relaxed mb-6"&gt;
+</p>
+<p>
+                            Shiv Meena, the Founder and CEO of SMT RECORDS OPC PVT LTD, is a driving force in the independent music scene. With a passion for empowering creators, he established SMT Records to bridge the gap between talent and global audiences.
+</p>
+<p>
+                        &lt;/p&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400 mb-8"&gt;
+</p>
+<p>
+                            "We are not just a distribution company; we are partners in your artistic journey. Our mission is to help you grow, protect your rights, and build a sustainable career."
+</p>
+<p>
+                        &lt;/p&gt;
+</p>
+<p>
+</p>
+<p>
+                        &lt;div class="flex gap-4"&gt;
+</p>
+<p>
+                            &lt;a href="https://www.facebook.com/SHIVMEENATONK" target="_blank" class="w-12 h-12 rounded-full bg-blue-600 flex items-center justify-center hover:bg-blue-700 transition-colors"&gt;
+</p>
+<p>
+                                &lt;i class="fab fa-facebook-f text-white text-lg"&gt;&lt;/i&gt;
+</p>
+<p>
+                            &lt;/a&gt;
+</p>
+<p>
+                            &lt;a href="https://www.instagram.com/shiv_meena_tonk" target="_blank" class="w-12 h-12 rounded-full bg-pink-600 flex items-center justify-center hover:bg-pink-700 transition-colors"&gt;
+</p>
+<p>
+                                &lt;i class="fab fa-instagram text-white text-lg"&gt;&lt;/i&gt;
+</p>
+<p>
+                            &lt;/a&gt;
+</p>
+<p>
+                            &lt;a href="mailto:smtrecords.info@gmail.com" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"&gt;
+</p>
+<p>
+                                &lt;i class="fas fa-envelope text-white text-lg"&gt;&lt;/i&gt;
+</p>
+<p>
+                            &lt;/a&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Artists Section --&gt;
+</p>
+<p>
+        &lt;section id="artists" class="py-20 bg-brand-dark"&gt;
+</p>
+<p>
+            &lt;div class="container mx-auto px-6"&gt;
+</p>
+<p>
+                &lt;div class="flex flex-col md:flex-row justify-between items-end mb-12"&gt;
+</p>
+<p>
+                    &lt;div&gt;
+</p>
+<p>
+                        &lt;h2 class="text-3xl md:text-5xl font-display font-bold mb-2"&gt;Our &lt;span class="text-brand-purple"&gt;Artists&lt;/span&gt;&lt;/h2&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400"&gt;Talent we represent and support.&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"&gt;
+</p>
+<p>
+                    &lt;!-- Artist 1 --&gt;
+</p>
+<p>
+                    &lt;div class="group relative rounded-2xl overflow-hidden aspect-[4/5]"&gt;
+</p>
+<p>
+                        &lt;img src="https://images.unsplash.com/photo-1516280440614-6697288d5d38?q=80&amp;w=2070&amp;auto=format&amp;fit=crop" alt="Shaitan Khatana" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"&gt;
+</p>
+<p>
+                        &lt;div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"&gt;&lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="absolute bottom-0 left-0 p-6 w-full"&gt;
+</p>
+<p>
+                            &lt;h3 class="text-2xl font-bold mb-1"&gt;Singer Shaitan Khatana&lt;/h3&gt;
+</p>
+<p>
+                            &lt;p class="text-brand-gold text-sm uppercase tracking-wider mb-4"&gt;Folk / Pop&lt;/p&gt;
+</p>
+<p>
+                            &lt;a href="#" class="inline-block px-4 py-2 border border-white/30 rounded-full text-xs hover:bg-white hover:text-black transition-all"&gt;View Profile&lt;/a&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Artist 2 --&gt;
+</p>
+<p>
+                    &lt;div class="group relative rounded-2xl overflow-hidden aspect-[4/5]"&gt;
+</p>
+<p>
+                        &lt;img src="https://images.unsplash.com/photo-1525362081669-2b4764d55232?q=80&amp;w=1976&amp;auto=format&amp;fit=crop" alt="Dinesh Bagri" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"&gt;
+</p>
+<p>
+                        &lt;div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"&gt;&lt;/div&gt;
+</p>
+<p>
+                        &lt;div class="absolute bottom-0 left-0 p-6 w-full"&gt;
+</p>
+<p>
+                            &lt;h3 class="text-2xl font-bold mb-1"&gt;Singer Dinesh Bagri&lt;/h3&gt;
+</p>
+<p>
+                            &lt;p class="text-brand-purple text-sm uppercase tracking-wider mb-4"&gt;Classical / Fusion&lt;/p&gt;
+</p>
+<p>
+                            &lt;a href="#" class="inline-block px-4 py-2 border border-white/30 rounded-full text-xs hover:bg-white hover:text-black transition-all"&gt;View Profile&lt;/a&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                     &lt;!-- Join Us Card --&gt;
+</p>
+<p>
+                     &lt;div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-white/5 border border-white/10 flex flex-col items-center justify-center text-center p-8 hover:bg-white/10 transition-colors"&gt;
+</p>
+<p>
+                        &lt;div class="w-16 h-16 rounded-full bg-brand-gold/20 flex items-center justify-center text-brand-gold mb-4 animate-bounce"&gt;
+</p>
+<p>
+                            &lt;i class="fas fa-plus text-2xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;h3 class="text-2xl font-bold mb-2"&gt;Join the Roster&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400 text-sm mb-6"&gt;Submit your demo today and start your global journey.&lt;/p&gt;
+</p>
+<p>
+                        &lt;a href="#contact" class="px-6 py-3 bg-brand-gold text-black font-bold rounded-full hover:bg-yellow-400 transition-all"&gt;
+</p>
+<p>
+                            Apply Now
+</p>
+<p>
+                        &lt;/a&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Featured Videos Section --&gt;
+</p>
+<p>
+        &lt;section id="videos" class="py-20 bg-[#15151a]"&gt;
+</p>
+<p>
+            &lt;div class="container mx-auto px-6"&gt;
+</p>
+<p>
+                &lt;div class="text-center mb-16"&gt;
+</p>
+<p>
+                    &lt;span class="text-brand-red font-bold tracking-widest uppercase text-sm"&gt;Watch Now&lt;/span&gt;
+</p>
+<p>
+                    &lt;h2 class="text-3xl md:text-5xl font-display font-bold mt-2"&gt;Featured &lt;span class="text-white"&gt;Videos&lt;/span&gt;&lt;/h2&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;!-- Main Highlight Video --&gt;
+</p>
+<p>
+                &lt;div class="rounded-3xl overflow-hidden shadow-2xl shadow-red-900/20 mb-10 border border-white/10"&gt;
+</p>
+<p>
+                    &lt;iframe class="w-full aspect-video" src="https://www.youtube.com/embed/MOSSnd4tk10" title="Featured Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen&gt;&lt;/iframe&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;!-- Grid of Videos --&gt;
+</p>
+<p>
+                &lt;div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6"&gt;
+</p>
+<p>
+                    &lt;div class="rounded-xl overflow-hidden shadow-lg border border-white/5 hover:border-brand-red/50 transition-all"&gt;
+</p>
+<p>
+                        &lt;iframe class="w-full aspect-video" src="https://www.youtube.com/embed/hRVPpL9xcbA" title="Video 2" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;div class="rounded-xl overflow-hidden shadow-lg border border-white/5 hover:border-brand-red/50 transition-all"&gt;
+</p>
+<p>
+                        &lt;iframe class="w-full aspect-video" src="https://www.youtube.com/embed/QRoBSmuPBN4" title="Video 3" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;div class="rounded-xl overflow-hidden shadow-lg border border-white/5 hover:border-brand-red/50 transition-all"&gt;
+</p>
+<p>
+                        &lt;iframe class="w-full aspect-video" src="https://www.youtube.com/embed/4cafR8GwlP4" title="Video 4" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;div class="rounded-xl overflow-hidden shadow-lg border border-white/5 hover:border-brand-red/50 transition-all"&gt;
+</p>
+<p>
+                        &lt;iframe class="w-full aspect-video" src="https://www.youtube.com/embed/7FvIsjn4OqM" title="Video 5" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;!-- Channel Links --&gt;
+</p>
+<p>
+                &lt;div class="flex flex-wrap justify-center gap-4 mt-12"&gt;
+</p>
+<p>
+                    &lt;a href="https://youtube.com/@smt_records_pvt_ltd" target="_blank" class="px-6 py-3 rounded-full bg-white/5 border border-white/10 flex items-center gap-3 hover:bg-brand-red hover:border-brand-red transition-all"&gt;
+</p>
+<p>
+                        &lt;i class="fab fa-youtube"&gt;&lt;/i&gt; SMT Records
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="https://youtube.com/@smt-meena-x420smt" target="_blank" class="px-6 py-3 rounded-full bg-white/5 border border-white/10 flex items-center gap-3 hover:bg-brand-red hover:border-brand-red transition-all"&gt;
+</p>
+<p>
+                        &lt;i class="fab fa-youtube"&gt;&lt;/i&gt; SMT Meena
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="https://youtube.com/@devmusicsopra1725" target="_blank" class="px-6 py-3 rounded-full bg-white/5 border border-white/10 flex items-center gap-3 hover:bg-brand-red hover:border-brand-red transition-all"&gt;
+</p>
+<p>
+                        &lt;i class="fab fa-youtube"&gt;&lt;/i&gt; Dev Music
+</p>
+<p>
+                    &lt;/a&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Team Section --&gt;
+</p>
+<p>
+        &lt;section id="team" class="py-20 bg-brand-dark relative"&gt;
+</p>
+<p>
+            &lt;div class="container mx-auto px-6"&gt;
+</p>
+<p>
+                &lt;h2 class="text-3xl md:text-5xl font-display font-bold text-center mb-16"&gt;Meet The &lt;span class="text-brand-blue"&gt;Team&lt;/span&gt;&lt;/h2&gt;
+</p>
+<p>
+</p>
+<p>
+                &lt;div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6"&gt;
+</p>
+<p>
+                    &lt;!-- Team Member 1 --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-6 rounded-2xl text-center group"&gt;
+</p>
+<p>
+                        &lt;div class="w-24 h-24 mx-auto rounded-full bg-gray-700 mb-4 overflow-hidden border-2 border-brand-blue"&gt;
+</p>
+<p>
+                            &lt;img src="https://ui-avatars.com/api/?name=Golu+Dobwal&amp;background=0D8ABC&amp;color=fff" alt="Golu Dobwal" class="w-full h-full object-cover"&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;h3 class="font-bold text-lg"&gt;Golu Dobwal&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-brand-blue text-sm"&gt;Manager&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Team Member 2 --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-6 rounded-2xl text-center group"&gt;
+</p>
+<p>
+                        &lt;div class="w-24 h-24 mx-auto rounded-full bg-gray-700 mb-4 overflow-hidden border-2 border-brand-purple"&gt;
+</p>
+<p>
+                            &lt;img src="https://ui-avatars.com/api/?name=Rinku+Dobwal&amp;background=8b5cf6&amp;color=fff" alt="Rinku Dobwal" class="w-full h-full object-cover"&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;h3 class="font-bold text-lg"&gt;Rinku Dobwal&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-brand-purple text-sm"&gt;Management&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Team Member 3 --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-6 rounded-2xl text-center group"&gt;
+</p>
+<p>
+                        &lt;div class="w-24 h-24 mx-auto rounded-full bg-gray-700 mb-4 overflow-hidden border-2 border-brand-red"&gt;
+</p>
+<p>
+                            &lt;img src="https://ui-avatars.com/api/?name=Harkesh+Saroya&amp;background=ef4444&amp;color=fff" alt="Harkesh Saroya" class="w-full h-full object-cover"&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;h3 class="font-bold text-lg"&gt;Harkesh Saroya&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-brand-red text-sm"&gt;Channel Management&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Team Member 4 --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-6 rounded-2xl text-center group"&gt;
+</p>
+<p>
+                        &lt;div class="w-24 h-24 mx-auto rounded-full bg-gray-700 mb-4 overflow-hidden border-2 border-brand-gold"&gt;
+</p>
+<p>
+                            &lt;img src="https://ui-avatars.com/api/?name=Golu+Meena&amp;background=eab308&amp;color=fff" alt="Golu Meena" class="w-full h-full object-cover"&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;h3 class="font-bold text-lg"&gt;Golu Meena&lt;/h3&gt;
+</p>
+<p>
+                        &lt;p class="text-brand-gold text-sm"&gt;Video Editor&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- AI Studio Section --&gt;
+</p>
+<p>
+        &lt;section id="ai-studio" class="py-20 relative bg-gradient-to-b from-brand-dark to-[#0a0a0f] border-t border-white/5"&gt;
+</p>
+<p>
+            &lt;div class="absolute inset-0 overflow-hidden"&gt;
+</p>
+<p>
+                &lt;div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand-purple/5 rounded-full blur-[120px]"&gt;&lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+            &lt;div class="container mx-auto px-6 relative z-10"&gt;
+</p>
+<p>
+                &lt;div class="text-center mb-16"&gt;
+</p>
+<p>
+                    &lt;span class="inline-block py-1 px-3 rounded-full bg-brand-purple/20 border border-brand-purple/30 text-brand-purple text-xs font-bold tracking-widest uppercase mb-4"&gt;
+</p>
+<p>
+                        Powered by Gemini AI
+</p>
+<p>
+                    &lt;/span&gt;
+</p>
+<p>
+                    &lt;h2 class="text-3xl md:text-5xl font-display font-bold mb-4"&gt;SMT &lt;span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-blue"&gt;AI Studio&lt;/span&gt;&lt;/h2&gt;
+</p>
+<p>
+                    &lt;p class="text-gray-400 max-w-2xl mx-auto"&gt;Cutting-edge tools for artists and creators. Use our AI to write lyrics or optimize your YouTube content.&lt;/p&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+                &lt;div class="grid lg:grid-cols-2 gap-8"&gt;
+</p>
+<p>
+                    &lt;!-- Tool 1: Lyrics Generator --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-8 rounded-3xl ai-glow transition-all duration-300"&gt;
+</p>
+<p>
+                        &lt;div class="flex items-center gap-4 mb-6"&gt;
+</p>
+<p>
+                            &lt;div class="w-12 h-12 rounded-xl bg-brand-purple/20 flex items-center justify-center text-brand-purple"&gt;
+</p>
+<p>
+                                &lt;i class="fas fa-music text-xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;h3 class="text-2xl font-bold"&gt;AI Lyric Lab&lt;/h3&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                        &lt;div class="space-y-4"&gt;
+</p>
+<p>
+                            &lt;div class="grid grid-cols-2 gap-4"&gt;
+</p>
+<p>
+                                &lt;div&gt;
+</p>
+<p>
+                                    &lt;label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2"&gt;Genre&lt;/label&gt;
+</p>
+<p>
+                                    &lt;select id="lyrics-genre" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-purple transition-colors text-white text-sm"&gt;
+</p>
+<p>
+                                        &lt;option value="Pop"&gt;Pop&lt;/option&gt;
+</p>
+<p>
+                                        &lt;option value="Rap/Hip-Hop"&gt;Rap/Hip-Hop&lt;/option&gt;
+</p>
+<p>
+                                        &lt;option value="Folk"&gt;Folk&lt;/option&gt;
+</p>
+<p>
+                                        &lt;option value="Romantic"&gt;Romantic&lt;/option&gt;
+</p>
+<p>
+                                        &lt;option value="Devotional"&gt;Devotional&lt;/option&gt;
+</p>
+<p>
+                                    &lt;/select&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                                &lt;div&gt;
+</p>
+<p>
+                                    &lt;label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2"&gt;Mood&lt;/label&gt;
+</p>
+<p>
+                                    &lt;select id="lyrics-mood" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-purple transition-colors text-white text-sm"&gt;
+</p>
+<p>
+                                        &lt;option value="Energetic"&gt;Energetic&lt;/option&gt;
+</p>
+<p>
+                                        &lt;option value="Sad/Emotional"&gt;Sad/Emotional&lt;/option&gt;
+</p>
+<p>
+                                        &lt;option value="Inspiring"&gt;Inspiring&lt;/option&gt;
+</p>
+<p>
+                                        &lt;option value="Party"&gt;Party&lt;/option&gt;
+</p>
+<p>
+                                    &lt;/select&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div&gt;
+</p>
+<p>
+                                &lt;label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2"&gt;Song Topic&lt;/label&gt;
+</p>
+<p>
+                                &lt;input type="text" id="lyrics-topic" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-purple transition-colors text-white text-sm" placeholder="e.g. Heartbreak in the city, Village life..."&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                            &lt;button onclick="generateLyrics()" id="lyrics-btn" class="w-full bg-gradient-to-r from-brand-purple to-indigo-600 py-4 rounded-xl font-bold text-white hover:opacity-90 transition-all flex items-center justify-center gap-2 group"&gt;
+</p>
+<p>
+                                &lt;i class="fas fa-sparkles group-hover:animate-spin"&gt;&lt;/i&gt; ✨ Generate Lyrics
+</p>
+<p>
+                            &lt;/button&gt;
+</p>
+<p>
+                            &lt;div id="lyrics-output" class="hidden mt-6"&gt;
+</p>
+<p>
+                                &lt;label class="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-2"&gt;Generated Result&lt;/label&gt;
+</p>
+<p>
+                                &lt;div class="bg-black/30 rounded-xl p-4 border border-white/5 max-h-60 overflow-y-auto custom-scrollbar"&gt;
+</p>
+<p>
+                                    &lt;pre id="lyrics-text" class="whitespace-pre-wrap font-sans text-gray-300 text-sm leading-relaxed"&gt;&lt;/pre&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;!-- Tool 2: YouTube Optimizer --&gt;
+</p>
+<p>
+                    &lt;div class="glass-card p-8 rounded-3xl ai-glow transition-all duration-300"&gt;
+</p>
+<p>
+                        &lt;div class="flex items-center gap-4 mb-6"&gt;
+</p>
+<p>
+                            &lt;div class="w-12 h-12 rounded-xl bg-brand-red/20 flex items-center justify-center text-brand-red"&gt;
+</p>
+<p>
+                                &lt;i class="fab fa-youtube text-xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;h3 class="text-2xl font-bold"&gt;YouTube Optimizer&lt;/h3&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                        &lt;div class="space-y-4"&gt;
+</p>
+<p>
+                            &lt;div&gt;
+</p>
+<p>
+                                &lt;label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2"&gt;Video Title&lt;/label&gt;
+</p>
+<p>
+                                &lt;input type="text" id="yt-title" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-red transition-colors text-white text-sm" placeholder="e.g. New Rajasthani Folk Song 2024"&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div&gt;
+</p>
+<p>
+                                &lt;label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2"&gt;Key Keywords (comma separated)&lt;/label&gt;
+</p>
+<p>
+                                &lt;input type="text" id="yt-keywords" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-red transition-colors text-white text-sm" placeholder="e.g. love song, dance, dj remix"&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+                            &lt;button onclick="generateDescription()" id="yt-btn" class="w-full bg-gradient-to-r from-brand-red to-orange-600 py-4 rounded-xl font-bold text-white hover:opacity-90 transition-all flex items-center justify-center gap-2 group"&gt;
+</p>
+<p>
+                                &lt;i class="fas fa-magic group-hover:animate-pulse"&gt;&lt;/i&gt; ✨ Optimize Description
+</p>
+<p>
+                            &lt;/button&gt;
+</p>
+<p>
+                            &lt;div id="yt-output" class="hidden mt-6"&gt;
+</p>
+<p>
+                                &lt;label class="block text-xs font-bold text-gray-500 uppercase tracking-wider mb-2"&gt;Generated Description&lt;/label&gt;
+</p>
+<p>
+                                &lt;div class="bg-black/30 rounded-xl p-4 border border-white/5 max-h-60 overflow-y-auto custom-scrollbar"&gt;
+</p>
+<p>
+                                    &lt;pre id="yt-text" class="whitespace-pre-wrap font-sans text-gray-300 text-sm leading-relaxed"&gt;&lt;/pre&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                                &lt;button onclick="copyToClipboard('yt-text')" class="mt-2 text-xs text-brand-blue hover:text-white flex items-center gap-1 transition-colors"&gt;
+</p>
+<p>
+                                    &lt;i class="fas fa-copy"&gt;&lt;/i&gt; Copy to Clipboard
+</p>
+<p>
+                                &lt;/button&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Contact Section --&gt;
+</p>
+<p>
+        &lt;section id="contact" class="py-20 relative"&gt;
+</p>
+<p>
+            &lt;div class="absolute inset-0 bg-gradient-to-t from-black via-brand-dark to-[#15151a]"&gt;&lt;/div&gt;
+</p>
+<p>
+            &lt;div class="container mx-auto px-6 relative z-10"&gt;
+</p>
+<p>
+                &lt;div class="max-w-4xl mx-auto glass-card rounded-3xl p-8 md:p-12 border-none shadow-2xl shadow-brand-purple/20"&gt;
+</p>
+<p>
+                    &lt;div class="text-center mb-10"&gt;
+</p>
+<p>
+                        &lt;h2 class="text-3xl md:text-5xl font-display font-bold mb-4"&gt;Get In Touch&lt;/h2&gt;
+</p>
+<p>
+                        &lt;p class="text-gray-400"&gt;Ready to release your music? Contact us today.&lt;/p&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                    &lt;div class="grid md:grid-cols-2 gap-12"&gt;
+</p>
+<p>
+                        &lt;!-- Contact Info --&gt;
+</p>
+<p>
+                        &lt;div class="space-y-8"&gt;
+</p>
+<p>
+                            &lt;div class="flex items-start gap-4"&gt;
+</p>
+<p>
+                                &lt;div class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center text-brand-gold flex-shrink-0"&gt;
+</p>
+<p>
+                                    &lt;i class="fas fa-envelope text-xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                                &lt;div&gt;
+</p>
+<p>
+                                    &lt;h4 class="font-bold text-lg"&gt;Email Us&lt;/h4&gt;
+</p>
+<p>
+                                    &lt;a href="mailto:smtrecords.info@gmail.com" class="text-gray-400 hover:text-white transition-colors"&gt;smtrecords.info@gmail.com&lt;/a&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="flex items-start gap-4"&gt;
+</p>
+<p>
+                                &lt;div class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center text-green-500 flex-shrink-0"&gt;
+</p>
+<p>
+                                    &lt;i class="fab fa-whatsapp text-2xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                                &lt;div&gt;
+</p>
+<p>
+                                    &lt;h4 class="font-bold text-lg"&gt;WhatsApp&lt;/h4&gt;
+</p>
+<p>
+                                    &lt;a href="https://wa.me/919680889918" class="text-gray-400 hover:text-white transition-colors"&gt;+91 9680889918&lt;/a&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="flex items-start gap-4"&gt;
+</p>
+<p>
+                                &lt;div class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center text-blue-500 flex-shrink-0"&gt;
+</p>
+<p>
+                                    &lt;i class="fas fa-map-marker-alt text-xl"&gt;&lt;/i&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                                &lt;div&gt;
+</p>
+<p>
+                                    &lt;h4 class="font-bold text-lg"&gt;Office&lt;/h4&gt;
+</p>
+<p>
+                                    &lt;p class="text-gray-400"&gt;SMT RECORDS OPC PVT LTD&lt;br&gt;India&lt;/p&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div class="pt-6"&gt;
+</p>
+<p>
+                                &lt;h4 class="font-bold text-sm uppercase tracking-widest text-gray-500 mb-4"&gt;Follow Founder&lt;/h4&gt;
+</p>
+<p>
+                                &lt;div class="flex gap-4"&gt;
+</p>
+<p>
+                                    &lt;a href="https://www.facebook.com/SHIVMEENATONK" class="w-10 h-10 rounded-full bg-[#1877F2] flex items-center justify-center hover:-translate-y-1 transition-transform"&gt;
+</p>
+<p>
+                                        &lt;i class="fab fa-facebook-f text-white"&gt;&lt;/i&gt;
+</p>
+<p>
+                                    &lt;/a&gt;
+</p>
+<p>
+                                    &lt;a href="https://www.instagram.com/shiv_meena_tonk" class="w-10 h-10 rounded-full bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-500 flex items-center justify-center hover:-translate-y-1 transition-transform"&gt;
+</p>
+<p>
+                                        &lt;i class="fab fa-instagram text-white"&gt;&lt;/i&gt;
+</p>
+<p>
+                                    &lt;/a&gt;
+</p>
+<p>
+                                &lt;/div&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                        &lt;/div&gt;
+</p>
+<p>
+                        &lt;!-- Form --&gt;
+</p>
+<p>
+                        &lt;form onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent to SMT Records.');" class="space-y-4"&gt;
+</p>
+<p>
+                            &lt;div&gt;
+</p>
+<p>
+                                &lt;label class="block text-sm font-bold text-gray-400 mb-2"&gt;Your Name&lt;/label&gt;
+</p>
+<p>
+                                &lt;input type="text" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-purple transition-colors text-white" placeholder="John Doe" required&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div&gt;
+</p>
+<p>
+                                &lt;label class="block text-sm font-bold text-gray-400 mb-2"&gt;Email Address&lt;/label&gt;
+</p>
+<p>
+                                &lt;input type="email" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-purple transition-colors text-white" placeholder="john@example.com" required&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div&gt;
+</p>
+<p>
+                                &lt;label class="block text-sm font-bold text-gray-400 mb-2"&gt;Subject&lt;/label&gt;
+</p>
+<p>
+                                &lt;select class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-purple transition-colors text-gray-300"&gt;
+</p>
+<p>
+                                    &lt;option&gt;Music Distribution&lt;/option&gt;
+</p>
+<p>
+                                    &lt;option&gt;YouTube Management&lt;/option&gt;
+</p>
+<p>
+                                    &lt;option&gt;Artist Inquiry&lt;/option&gt;
+</p>
+<p>
+                                    &lt;option&gt;Other&lt;/option&gt;
+</p>
+<p>
+                                &lt;/select&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;div&gt;
+</p>
+<p>
+                                &lt;label class="block text-sm font-bold text-gray-400 mb-2"&gt;Message&lt;/label&gt;
+</p>
+<p>
+                                &lt;textarea rows="4" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-purple transition-colors text-white" placeholder="Tell us about your music..." required&gt;&lt;/textarea&gt;
+</p>
+<p>
+                            &lt;/div&gt;
+</p>
+<p>
+                            &lt;button type="submit" class="w-full bg-gradient-to-r from-brand-purple to-brand-blue py-4 rounded-lg font-bold text-white hover:opacity-90 transition-opacity"&gt;
+</p>
+<p>
+                                Send Message
+</p>
+<p>
+                            &lt;/button&gt;
+</p>
+<p>
+                        &lt;/form&gt;
+</p>
+<p>
+                    &lt;/div&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/section&gt;
+</p>
+<p>
+        &lt;!-- Footer --&gt;
+</p>
+<p>
+        &lt;footer class="bg-black py-10 border-t border-white/5 text-center relative z-10"&gt;
+</p>
+<p>
+            &lt;div class="container mx-auto px-6"&gt;
+</p>
+<p>
+                &lt;h2 class="text-2xl font-display font-bold mb-4"&gt;SMT &lt;span class="text-brand-red"&gt;RECORDS&lt;/span&gt;&lt;/h2&gt;
+</p>
+<p>
+                &lt;p class="text-gray-500 text-sm mb-6"&gt;&amp;copy; 2024 SMT RECORDS OPC PVT LTD. All Rights Reserved.&lt;/p&gt;
+</p>
+<p>
+                &lt;div class="flex justify-center gap-6 text-sm text-gray-600"&gt;
+</p>
+<p>
+                    &lt;a href="#" class="hover:text-white transition-colors"&gt;Privacy Policy&lt;/a&gt;
+</p>
+<p>
+                    &lt;a href="#" class="hover:text-white transition-colors"&gt;Terms of Service&lt;/a&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+        &lt;/footer&gt;
+</p>
+<p>
+        &lt;!-- Floating WhatsApp --&gt;
+</p>
+<p>
+        &lt;a href="https://wa.me/919680889918" target="_blank" class="fixed bottom-6 right-6 z-50 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform animate-bounce hover:animate-none"&gt;
+</p>
+<p>
+            &lt;i class="fab fa-whatsapp text-white text-3xl"&gt;&lt;/i&gt;
+</p>
+<p>
+        &lt;/a&gt;
+</p>
+<p>
+        &lt;!-- Scripts --&gt;
+</p>
+<p>
+        &lt;script&gt;
+</p>
+<p>
+            // Mobile Menu Toggle
+</p>
+<p>
+            const menuBtn = document.getElementById('menu-btn');
+</p>
+<p>
+            const mobileMenu = document.getElementById('mobile-menu');
+</p>
+<p>
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+</p>
+<p>
+            menuBtn.addEventListener('click', () =&gt; {
+</p>
+<p>
+                mobileMenu.classList.toggle('hidden');
+</p>
+<p>
+            });
+</p>
+<p>
+            // Close mobile menu on link click
+</p>
+<p>
+            mobileLinks.forEach(link =&gt; {
+</p>
+<p>
+                link.addEventListener('click', () =&gt; {
+</p>
+<p>
+                    mobileMenu.classList.add('hidden');
+</p>
+<p>
+                });
+</p>
+<p>
+            });
+</p>
+<p>
+            // Navbar Scroll Effect
+</p>
+<p>
+            const navbar = document.getElementById('navbar');
+</p>
+<p>
+            window.addEventListener('scroll', () =&gt; {
+</p>
+<p>
+                if (window.scrollY &gt; 50) {
+</p>
+<p>
+                    navbar.classList.add('shadow-lg');
+</p>
+<p>
+                    navbar.classList.replace('bg-brand-dark/90', 'bg-brand-dark/95');
+</p>
+<p>
+                } else {
+</p>
+<p>
+                    navbar.classList.remove('shadow-lg');
+</p>
+<p>
+                    navbar.classList.replace('bg-brand-dark/95', 'bg-brand-dark/90');
+</p>
+<p>
+                }
+</p>
+<p>
+            });
+</p>
+<p>
+            // Gemini AI Logic
+</p>
+<p>
+            const apiKey = ""; // Set by environment
+</p>
+<p>
+            async function callGemini(prompt) {
+</p>
+<p>
+                const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+</p>
+<p>
+                const payload = {
+</p>
+<p>
+                    contents: [{ parts: [{ text: prompt }] }]
+</p>
+<p>
+                };
+</p>
+<p>
+                const delays = [1000, 2000, 4000, 8000, 16000];
+</p>
+<p>
+                for (let i = 0; i &lt; delays.length; i++) {
+</p>
+<p>
+                    try {
+</p>
+<p>
+                        const response = await fetch(url, {
+</p>
+<p>
+                            method: 'POST',
+</p>
+<p>
+                            headers: { 'Content-Type': 'application/json' },
+</p>
+<p>
+                            body: JSON.stringify(payload)
+</p>
+<p>
+                        });
+</p>
+<p>
+</p>
+<p>
+                        if (!response.ok) throw new Error(response.statusText);
+</p>
+<p>
+</p>
+<p>
+                        const data = await response.json();
+</p>
+<p>
+                        return data.candidates[0].content.parts[0].text;
+</p>
+<p>
+                    } catch (error) {
+</p>
+<p>
+                        if (i === delays.length - 1) throw error;
+</p>
+<p>
+                        await new Promise(resolve =&gt; setTimeout(resolve, delays[i]));
+</p>
+<p>
+                    }
+</p>
+<p>
+                }
+</p>
+<p>
+            }
+</p>
+<p>
+            async function generateLyrics() {
+</p>
+<p>
+                const genre = document.getElementById('lyrics-genre').value;
+</p>
+<p>
+                const mood = document.getElementById('lyrics-mood').value;
+</p>
+<p>
+                const topic = document.getElementById('lyrics-topic').value || "Love";
+</p>
+<p>
+                const btn = document.getElementById('lyrics-btn');
+</p>
+<p>
+                const outputDiv = document.getElementById('lyrics-output');
+</p>
+<p>
+                const outputText = document.getElementById('lyrics-text');
+</p>
+<p>
+                if (!topic) {
+</p>
+<p>
+                    alert("Please enter a topic for your song.");
+</p>
+<p>
+                    return;
+</p>
+<p>
+                }
+</p>
+<p>
+                // UI Loading State
+</p>
+<p>
+                const originalText = btn.innerHTML;
+</p>
+<p>
+                btn.innerHTML = '&lt;i class="fas fa-spinner fa-spin"&gt;&lt;/i&gt; Writing...';
+</p>
+<p>
+                btn.disabled = true;
+</p>
+<p>
+                const prompt = `Write song lyrics for a ${genre} song. 
+</p>
+<p>
+                               Mood: ${mood}. 
+</p>
+<p>
+                               Topic: ${topic}. 
+</p>
+<p>
+                               Structure: Verse 1, Chorus, Verse 2, Chorus, Bridge, Chorus. 
+</p>
+<p>
+                               Style: Professional, rhymes well, contemporary music industry standard.
+</p>
+<p>
+                               Output just the lyrics, no conversational filler.`;
+</p>
+<p>
+                try {
+</p>
+<p>
+                    const text = await callGemini(prompt);
+</p>
+<p>
+                    outputText.innerText = text;
+</p>
+<p>
+                    outputDiv.classList.remove('hidden');
+</p>
+<p>
+                } catch (error) {
+</p>
+<p>
+                    alert("AI service is currently busy. Please try again in a moment.");
+</p>
+<p>
+                    console.error(error);
+</p>
+<p>
+                } finally {
+</p>
+<p>
+                    btn.innerHTML = originalText;
+</p>
+<p>
+                    btn.disabled = false;
+</p>
+<p>
+                }
+</p>
+<p>
+            }
+</p>
+<p>
+            async function generateDescription() {
+</p>
+<p>
+                const title = document.getElementById('yt-title').value;
+</p>
+<p>
+                const keywords = document.getElementById('yt-keywords').value;
+</p>
+<p>
+                const btn = document.getElementById('yt-btn');
+</p>
+<p>
+                const outputDiv = document.getElementById('yt-output');
+</p>
+<p>
+                const outputText = document.getElementById('yt-text');
+</p>
+<p>
+                if (!title) {
+</p>
+<p>
+                    alert("Please enter a video title.");
+</p>
+<p>
+                    return;
+</p>
+<p>
+                }
+</p>
+<p>
+                // UI Loading State
+</p>
+<p>
+                const originalText = btn.innerHTML;
+</p>
+<p>
+                btn.innerHTML = '&lt;i class="fas fa-spinner fa-spin"&gt;&lt;/i&gt; Optimizing...';
+</p>
+<p>
+                btn.disabled = true;
+</p>
+<p>
+                const prompt = `Write a high-converting, SEO-friendly YouTube video description.
+</p>
+<p>
+                               Video Title: "${title}"
+</p>
+<p>
+                               Keywords to include: ${keywords || 'Music, Song, New Release'}
+</p>
+<p>
+                               Context: SMT RECORDS OPC PVT LTD official release.
+</p>
+<p>
+                               Structure:
+</p>
+<p>
+                               1. Catchy hook (2 lines)
+</p>
+<p>
+                               2. About the song (1 paragraph)
+</p>
+<p>
+                               3. Credits section (singer, lyrics, composer placeholders)
+</p>
+<p>
+                               4. Call to action (Subscribe, Like, Share)
+</p>
+<p>
+                               5. Hashtags (10 relevant tags)
+</p>
+<p>
+                               Tone: Professional, Exciting, Promotional.`;
+</p>
+<p>
+                try {
+</p>
+<p>
+                    const text = await callGemini(prompt);
+</p>
+<p>
+                    outputText.innerText = text;
+</p>
+<p>
+                    outputDiv.classList.remove('hidden');
+</p>
+<p>
+                } catch (error) {
+</p>
+<p>
+                    alert("AI service is currently busy. Please try again in a moment.");
+</p>
+<p>
+                    console.error(error);
+</p>
+<p>
+                } finally {
+</p>
+<p>
+                    btn.innerHTML = originalText;
+</p>
+<p>
+                    btn.disabled = false;
+</p>
+<p>
+                }
+</p>
+<p>
+            }
+</p>
+<p>
+            function copyToClipboard(elementId) {
+</p>
+<p>
+                const text = document.getElementById(elementId).innerText;
+</p>
+<p>
+                // Fallback for iframe environments
+</p>
+<p>
+                const textArea = document.createElement("textarea");
+</p>
+<p>
+                textArea.value = text;
+</p>
+<p>
+                document.body.appendChild(textArea);
+</p>
+<p>
+                textArea.select();
+</p>
+<p>
+                try {
+</p>
+<p>
+                    document.execCommand('copy');
+</p>
+<p>
+                    alert("Copied to clipboard!");
+</p>
+<p>
+                } catch (err) {
+</p>
+<p>
+                    console.error('Unable to copy', err);
+</p>
+<p>
+                }
+</p>
+<p>
+                document.body.removeChild(textArea);
+</p>
+<p>
+            }
+</p>
+<p>
+        &lt;/script&gt;
+</p>
+<p>
+    &lt;/body&gt;
+</p>
+<p>
+    &lt;/html&gt;
+</p>
